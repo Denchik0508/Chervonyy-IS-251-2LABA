@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="laba22/laba22.vcxproj" Id="9e99f718-84d0-49c6-a932-41cffd81af77" />
+</Solution>
